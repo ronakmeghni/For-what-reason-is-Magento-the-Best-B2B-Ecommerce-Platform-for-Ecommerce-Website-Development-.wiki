@@ -1,6 +1,6 @@
 The  site advancement market is quickly developing and B2B organizations have understood the adequacy of online business. 
 
-B2b website development have begun treating online business as a channel to not just draw in with clients and accomplish deals transformation yet in addition to gather direct information about the client's inclinations and different subtleties. 
+[B2b website development](https://magnetoitsolutions.com/services/b2b-ecommerce-solutions) have begun treating online business as a channel to not just draw in with clients and accomplish deals transformation yet in addition to gather direct information about the client's inclinations and different subtleties. 
 
 Like B2C, B2B trade is additionally a wildly aggressive business section. Shielding the portion of the overall industry from behemoths like Amazon is the need for the enormous wholesalers and makers. 
 
